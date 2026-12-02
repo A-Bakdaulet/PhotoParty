@@ -1,8 +1,7 @@
 # 📸 PartyPhoto
 
-**A frictionless shared photo album for weddings, parties, and large events.**
+A frictionless shared photo album for weddings, parties, and large events.**
 PartyPhoto solves a common post-event problem: guests take hundreds of great photos on their own phones, but those memories end up scattered across dozens of group chats—or never get shared at all. With PartyPhoto, guests simply scan a QR code at their table to upload their shots and browse everyone else's photos in one shared gallery.
----
 
 ## ✨ Key Features
 - **QR Code Access:** Place QR codes on event tables so guests can join the album in seconds.
